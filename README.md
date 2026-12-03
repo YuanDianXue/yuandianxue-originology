@@ -12,6 +12,16 @@ Keywords: yuandianxue, Originology, meta-theory, judgment, boundary, calibration
 
 ---
 
+## 联系方式 | Contact
+
+**电子邮箱 / Email:** [yuandianxue@outlook.com](mailto:yuandianxue@outlook.com)
+
+研究交流、实验反馈及合作咨询。
+
+For research inquiries, experimental feedback and collaboration inquiries.
+
+---
+
 ## 当前概念修正 · 2026 年 11 月 30 日
 
 **原点=主体=存在=可校=文明**
