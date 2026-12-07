@@ -34,6 +34,10 @@ For research inquiries, experimental feedback and collaboration inquiries.
 
 ---
 
+## 2026年12月7日｜原点学常见误区解答
+
+[《原点学常见误区解答》](./原点学常见误区解答_2026-12-07.md) — 作者：郭康。当下时间对常见问题的解答，不作为永久有效的标准答案。
+
 ## 公开文本
 
 ### 1. 《人为人》
