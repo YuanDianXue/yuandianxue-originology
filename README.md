@@ -14,6 +14,12 @@ Keywords: yuandianxue, Originology, meta-theory, judgment, boundary, calibration
 
 ---
 
+## 2026年12月9日｜原点学：元理论总纲（重修稿）
+
+**[阅读当前重修稿 · 中文原文](https://github.com/YuanDianXue/yuandianxue-originology/blob/main/%E5%8E%9F%E7%82%B9%E5%AD%A6_%E5%85%83%E7%90%86%E8%AE%BA%E6%80%BB%E7%BA%B2_2026-12-09.md)** — 郭康，版本时间戳：2026-12-09T21:20:38+08:00。仅适用于下次更新以前。
+
+本稿为当前总纲入口，历史版本仍保留。
+
 ## 联系方式 | Contact
 
 **电子邮箱 / Email:** [yuandianxue@outlook.com](mailto:yuandianxue@outlook.com)
@@ -24,7 +30,7 @@ For research inquiries, experimental feedback and collaboration inquiries.
 
 ---
 
-## 当前概念修正 · 2026 年 11 月 30 日
+## 历史概念修正 · 2026 年 11 月 30 日
 
 **原点=主体=存在=可校=文明**
 
@@ -77,7 +83,11 @@ For research inquiries, experimental feedback and collaboration inquiries.
 对应文件：  
 [04《原点，主体与关系》中层展开 作者定稿版 2026-03-16.pdf](./04《原点，主体与关系》中层展开%20作者定稿版%202026-03-16.pdf)
 
-### 5. 《原点学总纲》初版
+### 5. 《原点学：元理论总纲》及历次版本
+
+**[2026 年 12 月 9 日重修稿（当前版本）](https://github.com/YuanDianXue/yuandianxue-originology/blob/main/%E5%8E%9F%E7%82%B9%E5%AD%A6_%E5%85%83%E7%90%86%E8%AE%BA%E6%80%BB%E7%BA%B2_2026-12-09.md)**
+
+《原点学总纲》初版：
 
 郭康著，副题为“纲领与使用守则”。封面标为“原点学公开文本 · 第一版”，于北京时间 **2026 年 3 月 9 日**首次上传 GitHub。
 
