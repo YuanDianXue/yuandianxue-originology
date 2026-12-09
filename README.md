@@ -5,6 +5,8 @@
 
 此仓库收录原点学公开文本，作为当前统一入口。其所处理者，不先是答案，而先是问题的位置、边界、判断、归属、可校与结构稳定之问题。
 
+[从《原点学：元理论总纲》开始](./05《原点学：元理论总纲》总纲%20修订定稿版%202026-04.pdf) · [查阅文本目录与公开范围](https://yuandianxue.github.io/foundations/) · [用同一个 AI 做三分钟对照](https://github.com/YuanDianXue/origin-ai-protocol/blob/main/experiments/three-minute-test/README.md)
+
 Originology is a meta-theoretical text system concerned not first with answers, but with the structure of judgment:
 where judgment begins, how boundaries are formed, how responsibility and cost are assigned, and how civilization remains calibratable and stable.
 
@@ -65,6 +67,8 @@ For research inquiries, experimental feedback and collaboration inquiries.
 对应文件：  
 [03《文明成立假说：原点学》中层展开 正式公开定稿版 2026-03-07.pdf](./03《文明成立假说：原点学》中层展开%20正式公开定稿版%202026-03-07.pdf)
 
+本书后续的 [V5.0 正式定稿与历史版本](https://github.com/YuanDianXue/yuandianxue-origin-theory#readme) 收录于《文明成立假说》专库。
+
 ### 4. 《原点、主体与关系》
 
 原点学中层骨架文本。  
@@ -91,9 +95,9 @@ For research inquiries, experimental feedback and collaboration inquiries.
 
 ---
 
-## 第一阶段未公开全文的文稿
+## 仅列题名与简介的文稿
 
-本节列出文稿题名、体系位置与简介。
+以下保留早期目录编号。按作者 2026 年 12 月 3 日的[补充声明第四节（PDF）](./原点学元理论_原创归属授权及代表权补充声明_2026-12-03.pdf)，《1+1=2：论有限主体的在场》列入第一阶段，《原点学与战争》《原点学与思想》列入第二阶段，《原点学与地外文明》《原点学与智能生命》列入第三阶段。完整目录见[各阶段文本及公开状态](https://yuandianxue.github.io/foundations/)。
 
 ### 00. 《1+1=2：论有限主体的在场》
 
@@ -109,21 +113,18 @@ For research inquiries, experimental feedback and collaboration inquiries.
 ### 8. 《原点学与地外文明》
 
 原点学极端延展文本。  
-现阶段未完待续。  
 用于处理原点学进入地外文明、跨文明接触与更高层级文明判断时的可能结构。
 
 
 ### 9. 《原点学与智能生命》
 
 原点学极端延展文本。  
-现阶段未完待续。  
 用于处理原点学进入智能生命、非人主体、可校与文明边界问题时的可能结构。
 
 
 ### 10. 《原点学与思想》
 
 原点学极端延展文本。  
-现阶段未完待续。  
 用于处理原点学与诸子以来思想传统、答案归属、旧事重估及思想史位置之关系。
 
 
@@ -133,15 +134,17 @@ For research inquiries, experimental feedback and collaboration inquiries.
 
 | 文稿 | 体系位置 | 简介 |
 | --- | --- | --- |
-| 11. 《原点学与可校》 | 第二阶段开篇，2026 年 6 月 | 讨论谁有资格提出校正，以及事实、主体、尺度和代价如何进入检验。书中另有佛学专题。 |
+| 11. 《原点学与可校》 | 2026 年 6 月书稿，12 月 3 日公开目录列入第三阶段 | 讨论谁有资格提出校正，以及事实、主体、尺度和代价如何进入检验。书中另有佛学专题。 |
 | 《在场：有人在，不等于有人在场》 | 在场专题独立书稿，2026 年 6 月 | 从有限主体的亲历场景讨论在场、错位、重校与退场。与编号 00 的《1+1=2：论有限主体的在场》分别成书。 |
 | 《原点学26年11月版本，纯自述》 | 作者口语概论，2026 年 11 月 16 日 | 以甲乙问答等示例说明五端如何互相限权。随后补写的示例四将这一追问用于原点学自身。 |
 
 ## AI 运算协议
 
-《原点学 AI 运算协议 · 原型 0.1》把五端之间的限权与牵动写成可供 AI 试用的规则，说明何时执行“止”，以及补入材料后何时可以恢复判断。
+原点学 AI 运算协议是这套元理论在 AI 领域的实践。公开原型为 **0.5**。用同一模型在两个新会话中回答同一道题，对照两份原答，查看哪些条件被纳入、哪些被遗漏，以及是否引入了新的错误。
 
-[协议 0.1 中文正文](https://github.com/YuanDianXue/origin-ai-protocol/blob/main/protocols/0.1/protocol.zh-CN.md) · [协议独立仓库](https://github.com/YuanDianXue/origin-ai-protocol)
+[开始三分钟测试](https://github.com/YuanDianXue/origin-ai-protocol/blob/main/experiments/three-minute-test/README.md) · [0.5 中文协议](https://github.com/YuanDianXue/origin-ai-protocol/blob/main/protocols/0.5/protocol.zh-CN.md) · [阶段成果、反例与证据](https://github.com/YuanDianXue/origin-ai-protocol/blob/main/research/2026-12-06-integrated-results/README.md)
+
+早期版本可从 [0.1 中文原文](https://github.com/YuanDianXue/origin-ai-protocol/blob/main/protocols/0.1/protocol.zh-CN.md) 和[协议仓库的版本记录](https://github.com/YuanDianXue/origin-ai-protocol/blob/main/CHANGELOG.md)查阅。
 
 ---
 
