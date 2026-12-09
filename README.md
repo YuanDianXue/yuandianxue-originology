@@ -5,7 +5,7 @@
 
 此仓库收录原点学公开文本，作为当前统一入口。其所处理者，不先是答案，而先是问题的位置、边界、判断、归属、可校与结构稳定之问题。
 
-[从《原点学：元理论总纲》开始](./05《原点学：元理论总纲》总纲%20修订定稿版%202026-04.pdf) · [查阅文本目录与公开范围](https://yuandianxue.github.io/foundations/) · [用同一个 AI 做三分钟对照](https://github.com/YuanDianXue/origin-ai-protocol/blob/main/experiments/three-minute-test/README.md)
+[《原点学总纲》初版 · 2026 年 3 月 9 日上传](https://github.com/YuanDianXue/originology-archive/blob/3d26cd93522720d39bc6ff5e0690b09d48deeb64/originology-outline.pdf) · [查阅文本目录与公开范围](https://yuandianxue.github.io/foundations/) · [用同一个 AI 做三分钟对照](https://github.com/YuanDianXue/origin-ai-protocol/blob/main/experiments/three-minute-test/README.md)
 
 Originology is a meta-theoretical text system concerned not first with answers, but with the structure of judgment:
 where judgment begins, how boundaries are formed, how responsibility and cost are assigned, and how civilization remains calibratable and stable.
@@ -77,13 +77,13 @@ For research inquiries, experimental feedback and collaboration inquiries.
 对应文件：  
 [04《原点，主体与关系》中层展开 作者定稿版 2026-03-16.pdf](./04《原点，主体与关系》中层展开%20作者定稿版%202026-03-16.pdf)
 
-### 5. 《原点学：元理论总纲》
+### 5. 《原点学总纲》初版
 
-原点学入口文本。  
-用以说明其基本命题、使用守则、术语结构与阅读路径。
+郭康著，副题为“纲领与使用守则”。封面标为“原点学公开文本 · 第一版”，于北京时间 **2026 年 3 月 9 日**首次上传 GitHub。
 
-对应文件：  
-[05《原点学：元理论总纲》总纲 修订定稿版 2026-04.pdf](./05《原点学：元理论总纲》总纲%20修订定稿版%202026-04.pdf)
+[阅读初版 PDF](https://github.com/YuanDianXue/originology-archive/blob/3d26cd93522720d39bc6ff5e0690b09d48deeb64/originology-outline.pdf) · [同次上传的 DOCX](https://github.com/YuanDianXue/originology-archive/blob/3d26cd93522720d39bc6ff5e0690b09d48deeb64/originology-outline.docx) · [首次上传记录](https://github.com/YuanDianXue/originology-archive/commit/3d26cd93522720d39bc6ff5e0690b09d48deeb64)
+
+后续版本见[早期文稿档案](https://github.com/YuanDianXue/originology-archive#readme)和本库收录的[《原点学：元理论总纲》4 月修订定稿版（PDF）](./05《原点学：元理论总纲》总纲%20修订定稿版%202026-04.pdf)。
 
 ### 6. 《原点学的层级与阶段》
 
