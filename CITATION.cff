@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "引用具体文稿时请注明郭康、实际使用的中文原文、版本与来源。本首选引用指向2026年12月9日重修总纲。"
+title: "原点学 Originology — 公开文本总库"
+authors:
+  - family-names: Guo
+    given-names: Kang
+    orcid: "https://orcid.org/0009-0000-0281-169X"
+url: "https://github.com/YuanDianXue/yuandianxue-originology"
+preferred-citation:
+  type: book
+  title: "原点学：元理论总纲"
+  authors:
+    - family-names: Guo
+      given-names: Kang
+      orcid: "https://orcid.org/0009-0000-0281-169X"
+  version: "2026-12-09"
+  year: 2026
+  languages:
+    - zh
+  url: "https://github.com/YuanDianXue/yuandianxue-originology/blob/fc9ac221cc82ea7df23004102d36df5c554061f9/%E5%8E%9F%E7%82%B9%E5%AD%A6_%E5%85%83%E7%90%86%E8%AE%BA%E6%80%BB%E7%BA%B2_2026-12-09.md"
+keywords:
+  - "Originology"
+  - "meta-theory"
+  - "judgment"
+  - "civilization"
+  - "calibratability"
