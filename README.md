@@ -16,6 +16,12 @@ Keywords: yuandianxue, Originology, meta-theory, judgment, boundary, calibration
 
 ---
 
+## 2026年12月13日｜文明泡沫（续）
+
+**[《文明泡沫（续）：反过来看为什么AI技术的革命撕碎了文明泡沫》](./文明泡沫（续）_2026-12-13.pdf)** · [在线阅读](https://yuandianxue.github.io/essays/the-civilization-bubble-2/zh/)
+
+郭康 · 中文原稿 · PDF · 版本时间戳 `2026-12-13T17:20:42+08:00`（北京时间）
+
 ## 2026年12月9日｜原点学：元理论总纲（重修稿）
 
 **[阅读当前重修稿 · 中文原文](https://github.com/YuanDianXue/yuandianxue-originology/blob/main/%E5%8E%9F%E7%82%B9%E5%AD%A6_%E5%85%83%E7%90%86%E8%AE%BA%E6%80%BB%E7%BA%B2_2026-12-09.md)** — 郭康，版本时间戳：2026-12-09T21:20:38+08:00。仅适用于下次更新以前。
