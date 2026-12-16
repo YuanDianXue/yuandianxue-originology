@@ -16,6 +16,14 @@ Keywords: yuandianxue, Originology, meta-theory, judgment, boundary, calibration
 
 ---
 
+## 2026年12月16日｜从原点学角度看改变这件事
+
+**[《从原点学角度看改变这件事》](./从原点学角度看改变这件事_发布版.pdf)** · [在线阅读](https://yuandianxue.github.io/essays/on-change/zh/)
+
+郭康 · 中文原稿 · PDF · 3 页
+
+> 如果你一直在正确地解决一个错误的问题呢？
+
 ## 2026年12月13日｜文明泡沫（续）
 
 **[《文明泡沫（续）：反过来看为什么AI技术的革命撕碎了文明泡沫》](./文明泡沫（续）_2026-12-13.pdf)** · [在线阅读](https://yuandianxue.github.io/essays/the-civilization-bubble-2/zh/)
